@@ -1,0 +1,15 @@
+{
+  "links": {
+    "officialWebsite": "https://www.los-santos-sheriffs-department.com",
+    "socialMedia": {
+      "facebook": "https://www.facebook.com/LosSantosSheriffsDepartment",
+      "twitter": "https://twitter.com/LSSD",
+      "instagram": "https://www.instagram.com/lssd/"
+    },
+    "resources": {
+      "communityGuidelines": "https://www.los-santos-sheriffs-department.com/community-guidelines",
+      "reportingIssues": "https://www.los-santos-sheriffs-department.com/report-issues",
+      "jobApplications": "https://www.los-santos-sheriffs-department.com/join-us"
+    }
+  }
+}
